@@ -1,0 +1,8 @@
+{
+  "name": "Copy of FlavorAI: Your Intelligent Kitchen Companion",
+  "description": "A comprehensive food application featuring AI-powered recipe discovery, visual ingredient recognition, meal planning, and a voice-activated cooking assistant powered by Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
